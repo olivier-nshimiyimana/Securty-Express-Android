@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="patrol_navy">#FF0F172A</color>
+    <color name="patrol_navy_deep">#FF020617</color>
+    <color name="patrol_slate">#FF1E293B</color>
+    <color name="patrol_slate_stroke">#FF64748B</color>
+    <color name="patrol_input_fill">#FF111827</color>
+    <color name="patrol_input_stroke">#FF334155</color>
+    <color name="patrol_input_stroke_focus">#FFFACC15</color>
+    <color name="patrol_red">#FF991B1B</color>
+    <color name="patrol_red_deep">#FF450A0A</color>
+    <color name="patrol_red_banner">#FF7F1D1D</color>
+    <color name="patrol_red_soft">#FFF87171</color>
+    <color name="patrol_yellow">#FFFACC15</color>
+    <color name="patrol_yellow_soft">#FFFEF08A</color>
+    <color name="patrol_green">#FF22C55E</color>
+    <color name="patrol_green_stroke">#FF86EFAC</color>
+    <color name="patrol_sky">#FF38BDF8</color>
+    <color name="patrol_text">#FFF8FAFC</color>
+    <color name="patrol_text_muted">#FFCBD5E1</color>
+    <color name="patrol_text_dim">#FF94A3B8</color>
+    <color name="patrol_icon_bg">#FF0B1B3A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
